@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-28T14:55:08.031Z",
+  "fecha": "2026-12-29T14:02:58.274Z",
   "pastes": [
     {
       "id": "1010",
-      "activos": 238,
+      "activos": 231,
       "total": 240,
       "estado": "ok",
       "detalles": [
@@ -537,15 +537,15 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239041",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239042",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239043",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239044",
@@ -553,7 +553,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239045",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239046",
@@ -561,7 +561,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239047",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239048",
@@ -569,7 +569,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239049",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239050",
@@ -581,7 +581,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239052",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://www.mediafire.com/?comkunb66p1fd9g",
@@ -971,7 +971,7 @@
     },
     {
       "id": "1011",
-      "activos": 203,
+      "activos": 198,
       "total": 204,
       "estado": "ok",
       "detalles": [
@@ -1409,7 +1409,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239062",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239063",
@@ -1425,11 +1425,11 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239066",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239067",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239068",
@@ -1445,7 +1445,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239071",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239072",
@@ -1453,7 +1453,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239073",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://www.mediafire.com/?e14qwo2dqq01wxt",
@@ -1795,7 +1795,7 @@
     },
     {
       "id": "1012",
-      "activos": 194,
+      "activos": 190,
       "total": 207,
       "estado": "ok",
       "detalles": [
@@ -2217,7 +2217,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239021",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239022",
@@ -2233,7 +2233,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239025",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239026",
@@ -2241,7 +2241,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239027",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239028",
@@ -2249,7 +2249,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239029",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239030",
@@ -2317,27 +2317,27 @@
         },
         {
           "url": "https://dhtpre.com/file/93ngyzvuh1kk",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/mpju6lajs3ex",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/e6vb475h67ax",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/zth9pohx15h3",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/cdmuxm805bim",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/f8194ai9iz3a",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/3l5z76pjhxv2",
@@ -2345,27 +2345,27 @@
         },
         {
           "url": "https://dhtpre.com/file/363v60l952wn",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/o41uh7is8cwt",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/ihm3rgqgqdsv",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/8mkhirhw47bj",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/it3sdjfw9mml",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/file/wqk92wkratj3",
-          "estado": "caido"
+          "estado": "error"
         },
         {
           "url": "https://streamwish.to/gghju78127ao",
@@ -2631,7 +2631,7 @@
     },
     {
       "id": "1013",
-      "activos": 194,
+      "activos": 188,
       "total": 207,
       "estado": "ok",
       "detalles": [
@@ -3057,11 +3057,11 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239022",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239023",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239024",
@@ -3069,7 +3069,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239025",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239026",
@@ -3077,7 +3077,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239027",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239028",
@@ -3089,11 +3089,11 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239030",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239031",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239032",
@@ -3467,7 +3467,7 @@
     },
     {
       "id": "1014",
-      "activos": 194,
+      "activos": 185,
       "total": 207,
       "estado": "ok",
       "detalles": [
@@ -3889,31 +3889,31 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239021",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239022",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239023",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239024",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239025",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239026",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239027",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239028",
@@ -3925,11 +3925,11 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239030",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239031",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239032",
@@ -4335,7 +4335,7 @@
     },
     {
       "id": "0001",
-      "activos": 246,
+      "activos": 242,
       "total": 298,
       "estado": "ok",
       "detalles": [
@@ -4709,7 +4709,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239021",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239022",
@@ -4721,7 +4721,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239024",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239025",
@@ -4741,7 +4741,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239029",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239030",
@@ -4753,7 +4753,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239032",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://dhtpre.com/embed/93ngyzvuh1kk",
@@ -5535,7 +5535,7 @@
     },
     {
       "id": "0002",
-      "activos": 285,
+      "activos": 282,
       "total": 288,
       "estado": "ok",
       "detalles": [
@@ -5929,7 +5929,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239042",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239043",
@@ -5945,11 +5945,11 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239046",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239047",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239048",
@@ -5957,7 +5957,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239049",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239050",
@@ -5965,7 +5965,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239051",
-          "estado": "error"
+          "estado": "activo"
         },
         {
           "url": "https://vk.com/video-236916872_456239052",
@@ -6695,7 +6695,7 @@
     },
     {
       "id": "0003",
-      "activos": 322,
+      "activos": 317,
       "total": 324,
       "estado": "ok",
       "detalles": [
@@ -7037,7 +7037,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239062",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239063",
@@ -7045,15 +7045,15 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239064",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239065",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239066",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239067",
@@ -7081,7 +7081,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239073",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://morencius.com/embed/d8nhry1jzvhx",
@@ -7999,7 +7999,7 @@
     },
     {
       "id": "0004",
-      "activos": 228,
+      "activos": 222,
       "total": 228,
       "estado": "ok",
       "detalles": [
@@ -8341,7 +8341,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239074",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239075",
@@ -8349,7 +8349,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239076",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239077",
@@ -8361,7 +8361,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239079",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239080",
@@ -8373,15 +8373,15 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239082",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239083",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239084",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239085",
@@ -8919,7 +8919,7 @@
     },
     {
       "id": "0005",
-      "activos": 252,
+      "activos": 249,
       "total": 276,
       "estado": "ok",
       "detalles": [
@@ -9265,11 +9265,11 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239087",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239088",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239089",
@@ -9301,7 +9301,7 @@
         },
         {
           "url": "https://vk.com/video-236916872_456239096",
-          "estado": "activo"
+          "estado": "error"
         },
         {
           "url": "https://vk.com/video-236916872_456239097",
@@ -11391,7 +11391,7 @@
     },
     {
       "id": "0007",
-      "activos": 287,
+      "activos": 288,
       "total": 312,
       "estado": "ok",
       "detalles": [
@@ -11637,7 +11637,7 @@
         },
         {
           "url": "https://voe.sx/e/wfclnsucdsx5",
-          "estado": "error"
+          "estado": "activo"
         },
         {
           "url": "https://voe.sx/e/gphieqob00yq",
@@ -14389,19 +14389,19 @@
         },
         {
           "url": "https://voe.sx/qedzakqye850",
-          "estado": "error"
+          "estado": "caido"
         },
         {
           "url": "https://voe.sx/bjslzdpanohv",
-          "estado": "error"
+          "estado": "caido"
         },
         {
           "url": "https://voe.sx/laqus5nbk224",
-          "estado": "error"
+          "estado": "caido"
         },
         {
           "url": "https://voe.sx/v6evxjamjbjv",
-          "estado": "error"
+          "estado": "caido"
         },
         {
           "url": "https://voe.sx/ruoxjndzouaa",
